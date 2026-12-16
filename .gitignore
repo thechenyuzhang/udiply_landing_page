@@ -1,0 +1,6 @@
+# Local development files
+.DS_Store
+node_modules/
+.env
+.env.local
+*.tsbuildinfo
