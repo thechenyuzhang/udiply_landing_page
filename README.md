@@ -1,33 +1,34 @@
-# Udiply · Writing stronger résumé bullets
+# Udiply · What should a résumé assistant ask first?
 
-This landing page presents a résumé assistant that helps job seekers describe their actions and results. Its sections move from an introductory pitch to feature descriptions and a demo.
+I started thinking about Udiply after watching peers struggle to describe work they had already done. A vague bullet often hides a missing fact. Could a writing tool ask for that fact before suggesting a rewrite?
+
+[View the original demo link](https://www.youtube.com/watch?v=frETXjd1WAk) · [Read the landing page](index.html)
 
 ![Udiply hero and product mockup](docs/previews/udiply.png)
 
-The idea came from watching peers struggle to describe their work in a résumé. A small improvement in phrasing can help a reader see what someone actually did, especially when the initial draft only lists responsibilities.
+## A revision built from the writer's answers
 
-## What a stronger bullet looks like
+> **Draft** · Helped organize workshops.
 
-> **First draft** · Helped organize workshops.
->
-> **Revision** · Coordinated three workshops for 60 students and collected feedback after each session.
+| Question | Fictional answer |
+|---|---|
+| What were you responsible for? | I coordinated the sessions. |
+| How did you know who attended? | I used sign-in sheets at three workshops. |
+| What could you verify afterward? | Attendance totaled 60 visits, including repeat visitors. |
 
-This fictional example shows the intended change. The revision names an action, its scope and a follow-up. The figures are invented for this example. A real rewrite should only use details the applicant can verify.
+> **Revision** · Coordinated three workshops and tracked 60 visits using sign-in sheets.
 
-A good review question for the page is whether a visitor can infer what information to bring to the demo. The applicant supplies the facts. A writing assistant can help put them in a useful order.
+Calling those visits “60 students” would overstate the evidence. This hand-written example illustrates the STAR-style feedback I wanted the product to support. The page presents a concept and embedded video. Résumé scoring, screening performance and hiring outcomes were never established by the page.
 
-## Implementation
-
-Read [the page](index.html) alongside [the styles](css) and [client scripts](js). The compiled assets can be inspected without running the historical [Gulp pipeline](gulpfile.js).
-
-Serve the root locally, scroll to the demo section and inspect the feature cards. Embedded content may depend on external hosts. Use fictional résumé content if exploring any connected service.
-
-## Run locally
+<details>
+<summary>Preview the static site and see credits</summary>
 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Verification and limits
+Open `http://127.0.0.1:8000/` and scroll from the feature cards to the demo. The static page rendered in Chromium with outside requests blocked. Playback depends on an external host and was not verified.
 
-The local page rendered in Chromium with outside requests blocked. The evidence covers the marketing interface. No résumé scoring model or job-search outcome was evaluated.
+The compiled [styles](css) and [scripts](js) work independently of the historical [Gulp pipeline](gulpfile.js). The [HTML metadata](index.html#L9) credits Sameer Mehta. [The package manifest](package.json) identifies Start Bootstrap's New Age template and its MIT license.
+
+</details>
